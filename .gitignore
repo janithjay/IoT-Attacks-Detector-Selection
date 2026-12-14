@@ -1,0 +1,6 @@
+data/
+*.pkl
+*.so
+*.dll
+__pycache__/
+figures/

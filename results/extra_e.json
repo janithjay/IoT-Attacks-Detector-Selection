@@ -1,0 +1,696 @@
+{
+ "day1": {
+  "det": {
+   "ddos": [
+    6,
+    6
+   ],
+   "exhaustion": [
+    4,
+    4
+   ],
+   "tampering": [
+    4,
+    4
+   ],
+   "spoofing_dht": [
+    0,
+    2
+   ],
+   "spoofing_mpu": [
+    0,
+    2
+   ]
+  },
+  "sust": [
+   14,
+   14
+  ],
+  "fa": 0,
+  "node_days": 4.999826388888889,
+  "fa_day": 0.0,
+  "delay": {
+   "ddos": 14.0,
+   "exhaustion": 13.0,
+   "tampering": 12.0,
+   "spoofing_dht": null,
+   "spoofing_mpu": null
+  },
+  "fa_upper": 0.5991672591295177
+ },
+ "day2": {
+  "det": {
+   "ddos": [
+    11,
+    11
+   ],
+   "exhaustion": [
+    10,
+    10
+   ],
+   "tampering": [
+    4,
+    4
+   ],
+   "spoofing_dht": [
+    0,
+    2
+   ],
+   "spoofing_mpu": [
+    0,
+    3
+   ]
+  },
+  "sust": [
+   25,
+   25
+  ],
+  "fa": 0,
+  "node_days": 5.023564814814814,
+  "fa_day": 0.0,
+  "delay": {
+   "ddos": 14.0,
+   "exhaustion": 14.0,
+   "tampering": 14.0,
+   "spoofing_dht": null,
+   "spoofing_mpu": null
+  },
+  "fa_upper": 0.5963359454862378
+ },
+ "per_node": {
+  "1": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     3,
+     3
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     1
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    6,
+    6
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 42.5,
+    "exhaustion": 14.0,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "2": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    5,
+    5
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 15.0,
+    "exhaustion": 14.5,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "3": {
+   "det": {
+    "ddos": [
+     3,
+     3
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    6,
+    6
+   ],
+   "fa": 0,
+   "node_days": 1.0047222222222223,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 15.0,
+    "exhaustion": 14.0,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.981652249044612
+  },
+  "4": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     0,
+     0
+    ],
+    "spoofing_dht": [
+     0,
+     1
+    ],
+    "spoofing_mpu": [
+     0,
+     0
+    ]
+   },
+   "sust": [
+    4,
+    4
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 13.0,
+    "exhaustion": 13.0,
+    "tampering": null,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "5": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     1,
+     1
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     0
+    ]
+   },
+   "sust": [
+    4,
+    4
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 14.0,
+    "exhaustion": 14.0,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  }
+ },
+ "auroc": 0.9988410624397273,
+ "auprc": 0.9386313548915385,
+ "cost": {
+  "params": 20,
+  "bytes": 80,
+  "work": "20 MAC"
+ },
+ "loo": {
+  "False_1": {
+   "det": {
+    "ddos": [
+     0,
+     2
+    ],
+    "exhaustion": [
+     3,
+     3
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     1
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    4,
+    6
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": null,
+    "exhaustion": 20.0,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "False_2": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    5,
+    5
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 81.0,
+    "exhaustion": 16.5,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "False_3": {
+   "det": {
+    "ddos": [
+     3,
+     3
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    6,
+    6
+   ],
+   "fa": 1,
+   "node_days": 1.0047222222222223,
+   "fa_day": 0.9952999723527787,
+   "delay": {
+    "ddos": 14.0,
+    "exhaustion": 13.0,
+    "tampering": 12.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 4.721568223999468
+  },
+  "False_4": {
+   "det": {
+    "ddos": [
+     0,
+     2
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     0,
+     0
+    ],
+    "spoofing_dht": [
+     0,
+     1
+    ],
+    "spoofing_mpu": [
+     0,
+     0
+    ]
+   },
+   "sust": [
+    2,
+    4
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": null,
+    "exhaustion": 14.0,
+    "tampering": null,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "False_5": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     1,
+     1
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     0
+    ]
+   },
+   "sust": [
+    4,
+    4
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 16.0,
+    "exhaustion": 14.0,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "True_1": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     3,
+     3
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     1
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    6,
+    6
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 66.5,
+    "exhaustion": 20.0,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "True_2": {
+   "det": {
+    "ddos": [
+     1,
+     2
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    4,
+    5
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 72.0,
+    "exhaustion": 42.5,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "True_3": {
+   "det": {
+    "ddos": [
+     3,
+     3
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     1
+    ]
+   },
+   "sust": [
+    6,
+    6
+   ],
+   "fa": 4,
+   "node_days": 1.0047222222222223,
+   "fa_day": 3.9811998894111147,
+   "delay": {
+    "ddos": 14.0,
+    "exhaustion": 13.0,
+    "tampering": 12.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 9.110497234143008
+  },
+  "True_4": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     2,
+     2
+    ],
+    "tampering": [
+     0,
+     0
+    ],
+    "spoofing_dht": [
+     0,
+     1
+    ],
+    "spoofing_mpu": [
+     0,
+     0
+    ]
+   },
+   "sust": [
+    4,
+    4
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 13.0,
+    "exhaustion": 14.0,
+    "tampering": null,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  },
+  "True_5": {
+   "det": {
+    "ddos": [
+     2,
+     2
+    ],
+    "exhaustion": [
+     1,
+     1
+    ],
+    "tampering": [
+     1,
+     1
+    ],
+    "spoofing_dht": [
+     0,
+     0
+    ],
+    "spoofing_mpu": [
+     0,
+     0
+    ]
+   },
+   "sust": [
+    4,
+    4
+   ],
+   "fa": 0,
+   "node_days": 1.004710648148148,
+   "fa_day": 0.0,
+   "delay": {
+    "ddos": 14.0,
+    "exhaustion": 14.0,
+    "tampering": 14.0,
+    "spoofing_dht": null,
+    "spoofing_mpu": null
+   },
+   "fa_upper": 2.98168659710697
+  }
+ },
+ "('C', 'pernode_clean', 'OCSVM', 0)": {
+  "10": 8,
+  "20": 0,
+  "30": 0
+ },
+ "('C', 'pernode', 'MEAN', 0)": {
+  "10": 2298,
+  "20": 1051,
+  "30": 670
+ },
+ "('C', 'offset', 'MEAN', 0)": {
+  "10": 98,
+  "20": 35,
+  "30": 19
+ },
+ "('C', 'pernode_clean', 'MEAN', 0)": {
+  "10": 2490,
+  "20": 1144,
+  "30": 731
+ }
+}
