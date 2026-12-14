@@ -51,7 +51,3 @@ Steps 1 to 4 take a few hours on a two-core CPU. No GPU is needed. The `results/
 ## Tested with
 
 Python 3.13, NumPy 2.5, pandas 3.0, scikit-learn 1.9, SciPy 1.18 and Matplotlib 3.11. The autoencoder is scikit-learn's `MLPRegressor`.
-
-## Citation
-
-R. M. J. Jayashan, G. A. D. T. P. Jayawardena, H. M. D. S. Herath and B. V. K. I. Vidanage, "Detector selection for a low-cost out-of-band power watchdog against on-device IoT attacks," presented at the SCU Int. Conf. on Intelligent Systems and Engineering (ICISE 2026), Sri Lanka, Dec. 2026.
