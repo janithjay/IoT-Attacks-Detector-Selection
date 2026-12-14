@@ -1,7 +1,5 @@
 # Detector Selection for a Low-Cost Out-of-Band Power Watchdog Against On-Device IoT Attacks
 
-Analysis code for the paper of the same name (ICISE 2026, Paper ID 38), by R.M.J. Jayashan, G.A.D.T.P. Jayawardena, H.M.D.S. Herath and B.V.K.I. Vidanage, Faculty of Computing, General Sir John Kotelawala Defence University.
-
 The paper tests the open design choices of a power watchdog (which one-class detector to run, how to calibrate its threshold, how long the persistence rule should be, and how much memory each detector needs) on the public PowerTrace-IoT dataset. The firmware and camera data of the watchdog itself are in a separate repository: [Malware-Detection-System](https://github.com/janithjay/Malware-Detection-System).
 
 ## Data
